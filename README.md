@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Shopping Mart Application
 The Shopping Mart application is a comprehensive e-commerce platform that allows users to browse products, manage their shopping carts, and complete transactions. Built using modern web technologies, this project aims to provide a seamless shopping experience for customers while offering robust management features for administrators.
 
@@ -59,3 +60,6 @@ If you would like to contribute to this project, please fork the repository and 
 
 License
 This project is licensed under the MIT License. See the LICENSE file for details.
+=======
+# SHOPING-WEB
+>>>>>>> b04cc7cb2787579324279f9d3c033fd3c3904221
